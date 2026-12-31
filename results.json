@@ -1,0 +1,13 @@
+{
+  "n": 18,
+  "baseline_ms": 265.362,
+  "final_ms": 350.851,
+  "mean_change_ms": 85.489,
+  "median_change_ms": 81.473,
+  "slower": 16,
+  "lower_ms": 57.606,
+  "upper_ms": 112.818,
+  "min_leave_one_out_ms": 77.839,
+  "max_leave_one_out_ms": 91.641,
+  "last_three_vs_baseline_ms": 70.049
+}
